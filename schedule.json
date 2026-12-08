@@ -34,6 +34,13 @@
       "repeat_gap": [15, 25]
     },
     {
+      "name": "evening-top",
+      "time": "22:00-23:59",
+      "file": "top.mp3",
+      "volume": 45,
+      "repeat_gap": [15, 25]
+    },
+    {
       "name": "night-noise",
       "time": "00:00-06:00",
       "file": "beep.mp3",
