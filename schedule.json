@@ -23,28 +23,28 @@
       "name": "morning-music",
       "time": "08:30-19:00",
       "file": "daily.mp3",
-      "volume": 45,
+      "volume": 55,
       "repeat_gap": [5, 10]
     },
     {
       "name": "evening-music",
       "time": "20:00-22:00",
       "file": "daily.mp3",
-      "volume": 45,
+      "volume": 55,
       "repeat_gap": [15, 25]
     },
     {
       "name": "evening-top",
       "time": "22:00-23:59",
       "file": "top.mp3",
-      "volume": 45,
+      "volume": 50,
       "repeat_gap": [15, 25]
     },
     {
       "name": "night-noise",
       "time": "00:00-06:00",
       "file": "beep.mp3",
-      "volume": 45,
+      "volume": 50,
       "repeat_gap": [1, 90]
     }
   ]
