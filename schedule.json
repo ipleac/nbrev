@@ -5,19 +5,19 @@
       "name": "alarm-5",
       "time": "06:00",
       "file": "alarm.wav",
-      "volume": 65
+      "volume": 75
     },
     {
       "name": "alarm-6",
       "time": "06:30",
       "file": "alarm.wav",
-      "volume": 65
+      "volume": 75
     },
     {
       "name": "alarm-7",
       "time": "07:00",
       "file": "alarm.wav",
-      "volume": 65
+      "volume": 75
     },
     {
       "name": "morning-music",
@@ -44,7 +44,7 @@
       "name": "night-noise",
       "time": "00:00-06:00",
       "file": "beep.mp3",
-      "volume": 35,
+      "volume": 45,
       "repeat_gap": [1, 90]
     }
   ]
