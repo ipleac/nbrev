@@ -28,9 +28,9 @@
     },
     {
       "name": "daily-top",
-      "time": "10:30-18:00",
+      "time": "10:00-12:00",
       "file": "top.mp3",
-      "volume": 55,
+      "volume": 70,
       "repeat_gap": [15, 25]
     },
     {
